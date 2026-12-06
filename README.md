@@ -32,7 +32,7 @@ UEFI → UKI (kernel + initramfs + cmdline, optionally signed) → LUKS passphra
 
 ## Features
 
-- LUKS2 full-disk encryption (Argon2id; no GRUB, so no PBKDF2 limitation)
+- LUKS2 full-disk encryption (Argon2id)
 - Btrfs with `zstd` compression, Snapper timeline snapshots and pre/post snapshots on every pacman transaction (`snap-pac`)
 - Snapshot menu in the initramfs, after LUKS unlock, before the root mount
 - Hibernate to an encrypted swapfile; closing the lid hibernates instead of suspending
@@ -47,7 +47,7 @@ UEFI → UKI (kernel + initramfs + cmdline, optionally signed) → LUKS passphra
 
 ## Prerequisites
 
-- UEFI system (no legacy BIOS), at least 20 GB disk and 512 MB RAM
+- UEFI system (no legacy BIOS!), at least 20 GB disk and 512 MB RAM
 - For SecureBoot: firmware that supports Setup Mode / custom keys, and SecureBoot disabled during install
 - Internet on the live ISO (`iwctl` for WiFi)
 
